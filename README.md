@@ -41,7 +41,7 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
     Run the simulation and verify the simulation results.
 
 
-## Circuit Diagram
+## Circuit Diagram:
 
 <img width="712" height="433" alt="image" src="https://github.com/user-attachments/assets/ac1969f6-b2b5-4394-9dba-d457dfa5ebe9" />
 
